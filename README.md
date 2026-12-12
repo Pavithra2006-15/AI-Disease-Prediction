@@ -23,43 +23,6 @@ disease_prediction_app/
 ├── app.py                       # Streamlit web application
 ├── requirements.txt             # Python dependencies
 └── README.md                    # This file
-```
-
-## Installation
-
-1. **Clone or download the project**
-2. **Install dependencies**:
-   ```bash
-   pip install -r requirements.txt
-   ```
-
-## Usage
-
-### Method 1: Using Python Script (Recommended)
-
-1. **Train the model**:
-   ```bash
-   python train_model.py
-   ```
-
-2. **Run the web app**:
-   ```bash
-   streamlit run app.py
-   ```
-
-### Method 2: Using Jupyter Notebook
-
-1. **Start Jupyter**:
-   ```bash
-   jupyter notebook
-   ```
-
-2. **Open and run** `disease_prediction.ipynb`
-
-3. **Run the web app**:
-   ```bash
-   streamlit run app.py
-   ```
 
 ## How It Works
 
@@ -106,19 +69,4 @@ The system typically achieves:
 - **Feature Selection**: SelectKBest with chi-square test
 - **Data Processing**: Pandas, NumPy
 
-## Troubleshooting
 
-**Model not found error**: Run the training script first:
-```bash
-python train_model.py
-```
-
-**Import errors**: Install all dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-**Port already in use**: Specify a different port:
-```bash
-streamlit run app.py --server.port 8502
-```
